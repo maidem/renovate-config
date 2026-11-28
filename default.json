@@ -4,6 +4,7 @@
   "timezone": "Europe/Berlin",
   "schedule": ["before 6am"],
   "minimumReleaseAge": "3 days",
+  "prConcurrentLimit": 3,
   "packageRules": [
     {
       "description": "Major-Updates nur nach Freigabe im Dependency Dashboard",
