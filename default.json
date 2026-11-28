@@ -6,6 +6,11 @@
   "minimumReleaseAge": "3 days",
   "packageRules": [
     {
+      "description": "Major-Updates nur nach Freigabe im Dependency Dashboard",
+      "matchUpdateTypes": ["major"],
+      "dependencyDashboardApproval": true
+    },
+    {
       "description": "Minor/Patch gebündelt als ein PR (Review durch dich, da nicht überall CI existiert)",
       "matchUpdateTypes": ["minor", "patch"],
       "groupName": "minor-patch"
